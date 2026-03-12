@@ -4,12 +4,12 @@ import 'firebase/auth'
 import 'firebase/storage'
 
 const firebaseConfig = {
-    apiKey: "AIzaSyBB58sv5ecIsZ7UZanX9lESBHG35IAD1sM",
-    authDomain: "vue-playlists-liba.firebaseapp.com",
-    projectId: "vue-playlists-liba",
-    storageBucket: "vue-playlists-liba.appspot.com",
-    messagingSenderId: "41654894410",
-    appId: "1:41654894410:web:d848e0a39552f27a4c4bb3"
+    apiKey: process.env.VUE_APP_FIREBASE_API_KEY,
+    authDomain: process.env.VUE_APP_FIREBASE_AUTH_DOMAIN,
+    projectId: process.env.VUE_APP_FIREBASE_PROJECT_ID,
+    storageBucket: process.env.VUE_APP_FIREBASE_STORAGE_BUCKET,
+    messagingSenderId: process.env.VUE_APP_FIREBASE_MESSAGING_SENDER_ID,
+    appId: process.env.VUE_APP_FIREBASE_APP_ID
 };
 
 
@@ -25,4 +25,3 @@ const projectStorage = firebase.storage()
 const timestamp = firebase.firestore.FieldValue.serverTimestamp
 
 export { projectFirestore, projectAuth, projectStorage, timestamp }
-
